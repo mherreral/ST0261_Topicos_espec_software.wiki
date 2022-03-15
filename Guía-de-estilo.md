@@ -14,15 +14,15 @@
 ###  Reglas generales
 * Los archivos php deben iniciar con `<?php` seguido de una línea en blanco
 * Al final de los archivos php debe haber una línea en blanco
-* La definición de funciones debe estar separada por una línea en blanco\n
-`public function index()\n
-{\
-...\
-}\
+* La definición de funciones debe estar separada por una línea en blanco  
+`public function index()  
+{  
+...  
+}  
 
-public function save()\
-{\
-...\
+public function save()  
+{  
+...  
 }`
 
 ## Sintaxis de condicionales  <a name="ifStatements"></a>
