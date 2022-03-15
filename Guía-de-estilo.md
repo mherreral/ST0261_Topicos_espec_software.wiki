@@ -1,10 +1,12 @@
 ## Tabla de contenido
-1. [Sintaxis de condicionales (if)](#ifStatements)
-2. [Sintaxis de ciclos (for, while, etc)](#loopStatements)
-3. [Clases](#classes)
-4. [Variables](#vars)
-5. [Funciones](#functions)
+1. [Archivos](#files)
+2. [Sintaxis de condicionales (if)](#ifStatements)
+3. [Sintaxis de ciclos (for, while, etc)](#loopStatements)
+4. [Clases](#classes)
+5. [Variables](#vars)
+6. [Funciones](#functions)
 
+## Archivos  <a name="files"></a>
 ## Sintaxis de condicionales  <a name="ifStatements"></a>
 ## Sintaxis de ciclos <a name="loopStatements"></a>
 ## Clases <a name="classes"></a>
