@@ -15,7 +15,7 @@
 * Los archivos php deben iniciar con `<?php` seguido de una línea en blanco
 * Al final de los archivos php debe haber una línea en blanco
 * La definición de funciones debe estar separada por una línea en blanco
-`public function index()
+<p> `public function index()
 {
 ...
 }
@@ -23,28 +23,27 @@
 public function save()
 {
 ...
-}
-`
+}` <\p>
 
 ## Sintaxis de condicionales  <a name="ifStatements"></a>
 Los condicionales deben escribirse así:
-`<?php
+<p>`<?php
 if ($a > $b) 
 {
   echo "a es mayor que b";
-}`
+}` <\p>
 * Nótese el espacio entre el if y la expresión a evaluar.
 * Nótese los espacios en la expresión entre las variables y el operador lógico.
 * Nótese que se abren y cierran los curly braces en una nueva línea
 
 ## Sintaxis de ciclos <a name="loopStatements"></a>
 Los ciclos deben escribirse así:
-`<?php
+<p> `<?php
 $times = 0;
 while ($a > $b) 
 {
   $times++;
-}`
+}` <\p>
 * Nótese el espacio entre el ciclo y la expresión a evaluar.
 * Nótese los espacios en la expresión entre las variables y el operador lógico.
 * Nótese que se abren y cierran los curly braces en una nueva línea
@@ -62,10 +61,10 @@ while ($a > $b)
 * Las funciones deben ser nombradas en camelCase.
 * Preferiblemente deben tener nombres de acciones.
 * Al definir una función, se debe abrir y cerrar los curly braces en una línea diferente
-`public function index()
+<p> `public function index()
 {
 ...
-}`
+}` <\p>
 
 ### Llamadas a funciones
 * Cuando se requiera llamar a una función, no deben haber espacios entre la función y los paréntesis
