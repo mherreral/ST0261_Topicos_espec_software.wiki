@@ -32,15 +32,14 @@ Los condicionales deben escribirse así:
 ```
 <?php
 
-if ($a > $b) 
-{
+if ($a > $b) {
   echo "a es mayor que b";
 }
 ```
 
 * Nótese el espacio entre el if y la expresión a evaluar.
 * Nótese los espacios en la expresión entre las variables y el operador lógico.
-* Nótese que se abren y cierran los curly braces en una nueva línea
+* Nótese el espacio entre el paréntesis y el curly brace que abre
 
 ## Sintaxis de ciclos <a name="loopStatements"></a>
 Los ciclos deben escribirse así:
@@ -48,8 +47,7 @@ Los ciclos deben escribirse así:
 <?php
 
 $times = 0;
-while ($a > $b) 
-{
+while ($a > $b) {
   $times++;
 }
 ```
