@@ -31,6 +31,7 @@ public function save()
 Los condicionales deben escribirse así:
 ```
 <?php
+
 if ($a > $b) 
 {
   echo "a es mayor que b";
@@ -45,6 +46,7 @@ if ($a > $b)
 Los ciclos deben escribirse así:
 ```
 <?php
+
 $times = 0;
 while ($a > $b) 
 {
