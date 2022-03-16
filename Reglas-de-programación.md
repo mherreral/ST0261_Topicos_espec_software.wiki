@@ -4,6 +4,7 @@
 * No poner paths (ni relativos ni absolutos) en la redirección o muestra de las vistas.
 * Si hay un método que elimine valores de la base de datos, utilice al final una redirección (nunca desplegar una vista).
 * Las funciones que tengan porciones de código que no sean obvias, deben tener un comentario asociado diciendo qué hace.
+* Las funciones deben ser llamadas en la medida de lo posible como una acción.
 
 ## Vistas
 * Por cada controlador debe haber una carpeta en `resources/views` con el mismo nombre y allí se deben guardar los blades asociados.
