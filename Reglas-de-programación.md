@@ -23,3 +23,6 @@
 ## Rutas
 * Las rutas deben estar asociadas a un controlador.
 * Lo único que se debe hacer es llamar métodos del controlador (no lógica).
+
+## Notas
+Para trabajar en el proyecto, **nunca** se debe hacer push al main, se debe crear una rama que se nombre como <tipo>-<funcionalidad>, en donde tipo puede ser fix (para arreglar un problema) o dev (para agregar una nueva funcionalidad), y funcionalidad será el tema que se está tratando. Luego de tener los cambios en la rama, hacer un pull request y asociar al arquitecto como reviewer.
