@@ -14,6 +14,12 @@ Nuestro equipo implementará una tienda de licores en línea, en donde los clien
 
 ### Diagrama de clases <a name="classDiagram"></a>
 <p align="center"><img src="https://drive.google.com/uc?export=view&id=1F3yIrt1Ow6_awNuw3SBCIajegEkNhOhx"></p>
-### Diagrama de arquitectura <a name="architectureDiagram"></a>
 
+- Link a drive: https://drive.google.com/file/d/1F3yIrt1Ow6_awNuw3SBCIajegEkNhOhx/view?usp=sharing
+
+
+### Diagrama de arquitectura <a name="architectureDiagram"></a>
+<p align="center"><img src="https://drive.google.com/uc?export=view&id=1VLUV7Qn2d8pXBSF4_jnkL3cmlwc_a7Mw"></p>
+
+- Link a drive: https://drive.google.com/file/d/1VLUV7Qn2d8pXBSF4_jnkL3cmlwc_a7Mw/view?usp=sharing
 
