@@ -21,3 +21,11 @@ Está implementada en los siguientes archivos:
 
 * app/Http/Controllers/User/LiquorController.php cuya implementación se encuentra en las líneas **48, 50, 52** integrada a la función `search`
 * resources/views/user/liquor/index.blade.php cuya implementación principal se encuentra en las líneas **15-18** integrada con el formulario que redirige a `user.liquor.search`
+
+### mostrar el promedio de calificaciones en el detalle de un licor
+En la página se puede ver el promedio de calificaciones dadas en los comentarios de un licor.
+
+Está implementada en los siguientes archivos:
+
+* app/Http/Controllers/User/LiquorController.php cuya implementación se encuentra en las líneas **35-42** integrada a la función `show`
+* resources/views/user/liquor/show.blade.php cuya implementación principal se encuentra en las líneas **60-69**
