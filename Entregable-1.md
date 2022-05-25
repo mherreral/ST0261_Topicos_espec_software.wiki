@@ -23,3 +23,14 @@ Nuestro equipo implementará una tienda de licores en línea, en donde los clien
 
 - Link a drive: https://drive.google.com/file/d/1VLUV7Qn2d8pXBSF4_jnkL3cmlwc_a7Mw/view?usp=sharing
 
+### API de Kanye West
+![image](https://user-images.githubusercontent.com/53027815/170277331-be535965-06e8-4a49-86e7-e2d5d7cf72f7.png)
+
+
+### API de compañeros del grupo
+![image](https://user-images.githubusercontent.com/53027815/170277150-9e07640c-f2c9-4263-895c-c15028773961.png)
+
+## API que exponemos nosotros
+![image](https://user-images.githubusercontent.com/53027815/170277453-ec3baf07-ab77-46df-baad-e6c1610c3bfd.png)
+
+
